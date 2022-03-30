@@ -31,6 +31,7 @@ SciSports: playing style indicators for each player
 
 ### Methodology
 Observation setting: between players who have actually played together
+
 Predictive setting: between players who have never played together before
 
 ### Result
