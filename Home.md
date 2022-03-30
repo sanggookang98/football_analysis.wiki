@@ -35,6 +35,7 @@ Predictive setting: between players who have never played together before
 
 ### Result
 Highest chemistry player pairs(ex. Mohamed Salah-Roberto Firmino)
+
 Recommend player for each team
 Recommend team for each player
 
