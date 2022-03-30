@@ -26,8 +26,17 @@ MIT SLOAN Sports analytics conference 2020
 https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5f6a65bbdcaade78f1585c97_Bransen_paper_player_chemistry.pdf
 
 ### Data
+Wyscout match: 106 domestic and international competitions since the start of the 2015/2016 season(on-the-ball action)
+SciSports: playing style indicators for each player
+
 ### Methodology
+Observation setting: between players who have actually played together
+Predictive setting: between players who have never played together before
+
 ### Result
+Highest chemistry player pairs(ex. Mohamed Salah-Roberto Firmino)
+Recommend player for each team
+Recommend team for each player
 
 ## Risk of Collusion: Will Groups of 3 Ruin the FIFA World Cup?
 MIT SLOAN Sports analytics conference 2021
