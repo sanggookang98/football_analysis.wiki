@@ -37,6 +37,7 @@ Predictive setting: between players who have never played together before
 Highest chemistry player pairs(ex. Mohamed Salah-Roberto Firmino)
 
 Recommend player for each team
+
 Recommend team for each player
 
 ## Risk of Collusion: Will Groups of 3 Ruin the FIFA World Cup?
