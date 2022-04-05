@@ -27,6 +27,7 @@ https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5f6a65bbdcaade78f158
 
 ### Data
 Wyscout match: 106 domestic and international competitions since the start of the 2015/2016 season(on-the-ball action)
+
 SciSports: playing style indicators for each player
 
 ### Methodology
@@ -51,6 +52,9 @@ https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/606e51a178c5517440a6
 ### Result
 In order to minimize this risk, the team that plays the first two group games should be the a priori strongest team in the group(Match Day 3 of the World Cup would feature none of the seeded teams)
 
+3-2-1-0 point system does not do a better job at decreasing the risk of collusion than the 3-0 point system
+
+Introduction of groups of three is a terrible step back in the history of the World Cup
 
 ## Decomposing the Immeasurable Sport: A deep learning expected possession value framework for soccer
 MIT SLOAN Sports analytics conference 2019
