@@ -49,6 +49,8 @@ https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/606e51a178c5517440a6
 ### Data
 ### Methodology
 ### Result
+In order to minimize this risk, the team that plays the first two group games should be the a priori strongest team in the group(Match Day 3 of the World Cup would feature none of the seeded teams)
+
 
 ## Decomposing the Immeasurable Sport: A deep learning expected possession value framework for soccer
 MIT SLOAN Sports analytics conference 2019
@@ -81,6 +83,42 @@ https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5fee0a8b9838792227ec
 www.nature.com/scientificdata
 
 https://www.nature.com/articles/s41597-019-0247-7
+
+### Data
+### Methodology
+### Result
+
+## The Pressing Game: Optimal Defensive Disruption in Soccer
+MIT SLOAN Sports analytics conference 2016
+
+https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5ff4b100047e8e5ff54dde7a_The%20Pressing%20Game%20Optimal%20Defensive%20Disruption%20in%20Soccer.pdf
+
+### Data
+### Methodology
+### Result
+
+## “Quality vs Quantity”: Improved Shot Prediction in Soccer using Strategic Features from Spatiotemporal Data
+MIT SLOAN Sports analytics conference 2015
+
+https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5fee09c092fcdb0989d51ecf_1034_rppaper_SoccerPaper5.pdf
+
+### Data
+### Methodology
+### Result
+
+## “Win at Home and Draw Away”: Automatic Formation Analysis Highlighting the Differences in Home and Away Team Behaviors
+MIT SLOAN Sports analytics conference 2014
+
+https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5fee0764983879a261ec7703_2014_SSAC_Win-at-Home-Draw-Away.pdf
+
+### Data
+### Methodology
+### Result
+
+## “Win at Home and Draw Away”: Automatic Formation Analysis Highlighting the Differences in Home and Away Team Behaviors
+MIT SLOAN Sports analytics conference 2014
+
+https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5fee0764983879a261ec7703_2014_SSAC_Win-at-Home-Draw-Away.pdf
 
 ### Data
 ### Methodology
