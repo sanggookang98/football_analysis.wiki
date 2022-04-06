@@ -62,7 +62,16 @@ MIT SLOAN Sports analytics conference 2019
 https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5f6d3918b19ea5c5745d34bf_Decomposing-the-Immeasurable-Sport.pdf
 
 ### Data
+STATS LLC optical tracking data: 2012-2013 Premier League season
+Footovision optical tracking data: FC Barcelona matches in the 2017-2018 and 2018-2019 La Liga season
+
 ### Methodology
+EPV is a real number in the [-1, 1] range, expressing the likelihood of a possession ending in a goal for the attacking team (1) or a goal by the defending team (-1) 
+
+EPV = pass + goal + destination
+
+logistic regression, convolutional neural network, deep neural network(machine learning algorithm)
+
 ### Result
 
 ## Wide Open Spaces: A statistical technique for measuring space creation in professional soccer
