@@ -49,6 +49,8 @@ https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/606e51a178c5517440a6
 
 ### Data
 ### Methodology
+Simulation
+
 ### Result
 In order to minimize this risk, the team that plays the first two group games should be the a priori strongest team in the group(Match Day 3 of the World Cup would feature none of the seeded teams)
 
@@ -73,6 +75,13 @@ EPV = pass + goal + destination
 logistic regression, convolutional neural network, deep neural network(machine learning algorithm)
 
 ### Result
+Possible set of actions: best pass location for every teammate, the location of the player in the next second according to his velocity for the ball-drive component, and the event of shooting from the current location
+
+Model is trained to obtain the expected result for every action on an average player of the Premier League and Spanish League (the data used for training), but does not have individual player information
+
+Addressing a key feature of this sport: understanding player interaction in space.
+
+This EPV framework for soccer opens the door for a wide set of applications in soccer analytics, covering player-level and team-level performance evaluation, detailed decision-making analysis, effective querying of value actions, evaluation of off-ball contribution, and many others.
 
 ## Wide Open Spaces: A statistical technique for measuring space creation in professional soccer
 MIT SLOAN Sports analytics conference 2018
