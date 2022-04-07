@@ -89,8 +89,16 @@ MIT SLOAN Sports analytics conference 2018
 https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5ff4ae0f047e8ed5f14dd294_A%20statistical%20technique%20for%20measuring%20space%20creation%20in%20professional%20soccer.pdf
 
 ### Data
+Metrica Sports optical tracking data
+
 ### Methodology
+Player influence: binormal distribution(location, velocity, angle)
+Team pitch control: logistic function with 2 teams' players
+Value of location: location, location of ball
+
 ### Result
+Evaluate ability of each player to control space
+Active occupation vs passive occupation
 
 ## Data-Driven Ghosting using Deep Imitation Learning
 MIT SLOAN Sports analytics conference 2017
@@ -109,6 +117,7 @@ https://www.nature.com/articles/s41597-019-0247-7
 ### Data
 ### Methodology
 ### Result
+Several examples to use football data
 
 ## The Pressing Game: Optimal Defensive Disruption in Soccer
 MIT SLOAN Sports analytics conference 2016
@@ -123,15 +132,6 @@ https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5ff4b100047e8e5ff54d
 MIT SLOAN Sports analytics conference 2015
 
 https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5fee09c092fcdb0989d51ecf_1034_rppaper_SoccerPaper5.pdf
-
-### Data
-### Methodology
-### Result
-
-## “Win at Home and Draw Away”: Automatic Formation Analysis Highlighting the Differences in Home and Away Team Behaviors
-MIT SLOAN Sports analytics conference 2014
-
-https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5fee0764983879a261ec7703_2014_SSAC_Win-at-Home-Draw-Away.pdf
 
 ### Data
 ### Methodology
