@@ -93,11 +93,14 @@ Metrica Sports optical tracking data
 
 ### Methodology
 Player influence: binormal distribution(location, velocity, angle)
+
 Team pitch control: logistic function with 2 teams' players
+
 Value of location: location, location of ball
 
 ### Result
 Evaluate ability of each player to control space
+
 Active occupation vs passive occupation
 
 ## Data-Driven Ghosting using Deep Imitation Learning
