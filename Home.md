@@ -65,6 +65,7 @@ https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5f6d3918b19ea5c5745d
 
 ### Data
 STATS LLC optical tracking data: 2012-2013 Premier League season
+
 Footovision optical tracking data: FC Barcelona matches in the 2017-2018 and 2018-2019 La Liga season
 
 ### Methodology
