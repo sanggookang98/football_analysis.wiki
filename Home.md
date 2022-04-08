@@ -128,8 +128,15 @@ MIT SLOAN Sports analytics conference 2016
 https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5ff4b100047e8e5ff54dde7a_The%20Pressing%20Game%20Optimal%20Defensive%20Disruption%20in%20Soccer.pdf
 
 ### Data
+Prozone EPL season 2012/13, 2013/14 and 2014/15 events data
+
 ### Methodology
+Season average disruption surface: generalized linear spatial regression
+
 ### Result
+The disruption and control coefficients can be viewed as a team metric that quantifies team attributes in a unique way
+
+Using the cartography to improve teams
 
 ## “Quality vs Quantity”: Improved Shot Prediction in Soccer using Strategic Features from Spatiotemporal Data
 MIT SLOAN Sports analytics conference 2015
@@ -146,5 +153,12 @@ MIT SLOAN Sports analytics conference 2014
 https://global-uploads.webflow.com/5f1af76ed86d6771ad48324b/5fee0764983879a261ec7703_2014_SSAC_Win-at-Home-Draw-Away.pdf
 
 ### Data
+Prozone data, Opta
+
 ### Methodology
+EM method
+
 ### Result
+Automatically detect and visualize formations
+
+Same formations, but home teams played significantly higher up the field compared to when they played away
